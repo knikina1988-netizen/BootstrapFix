@@ -1,0 +1,5 @@
+name: BootstrapFix
+version: 1.0
+main: ru.fix.BootstrapFix
+api-version: '1.21'
+load: STARTUP
